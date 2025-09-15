@@ -1,0 +1,33 @@
+@import url(variables.css);
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--pale-blue);
+}
+
+.container {
+  background-color: var(--light-royal-blue);
+  padding: 30px;
+  border-radius: 30px;
+}
+
+.score-result {
+  color: var(--white);
+  margin: 15px 0;
+}
+
+.score-summary {
+  color: var(--persian-blue);
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
